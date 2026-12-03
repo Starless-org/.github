@@ -1,10 +1,6 @@
 <div align="center">
 
-# Starless
-
-### Soluciones tecnológicas a la medida, desde Antofagasta para todo Chile
-
-*Software, automatización y presencia digital para empresas de todos los tamaños.*
+<img src="assets/banner.svg" width="100%" alt="Starless · Soluciones tecnológicas a la medida, desde Antofagasta">
 
 ![Chile](https://img.shields.io/badge/Hecho_en-Chile-D52B1E?style=flat-square)
 ![Antofagasta](https://img.shields.io/badge/Base-Antofagasta-0039A6?style=flat-square)
